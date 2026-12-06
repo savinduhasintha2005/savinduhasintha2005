@@ -80,6 +80,9 @@ I enjoy developing real-world projects, solving complex problems, exploring new 
 <img src="https://img.shields.io/badge/AWS_Cloud-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 </p>
 
+---
+## 📊 My Repositories
+
 
 ---
 ## 📊 GitHub Stats
